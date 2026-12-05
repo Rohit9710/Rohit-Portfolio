@@ -3,139 +3,124 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rohit Shrivastava | Full Stack Developer & AI/ML Engineer</title>
-<meta name="description" content="Portfolio of Rohit Shrivastava, final-year B.Tech CSE student building full stack web apps (MERN) and machine learning systems.">
+<title>Rohit Shrivastava | Full Stack Developer & AI/ML</title>
+<meta name="description" content="Portfolio of Rohit Shrivastava: full stack (MERN) and machine learning developer.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#0a0b1e; --bg2:#12142e; --card:#171a3a; --line:#2a2e5c;
-  --text:#eceeff; --muted:#a3a8d6;
-  --violet:#7c5cff; --coral:#ff6b8a; --mint:#35f0c0; --amber:#ffc857;
-  --grad:linear-gradient(120deg,var(--violet),var(--coral) 55%,var(--amber));
-}
+:root{--bg:#0a0b1e;--bg2:#12142e;--card:#171a3a;--line:#2a2e5c;--text:#eceeff;--muted:#a3a8d6;--violet:#7c5cff;--coral:#ff6b8a;--mint:#35f0c0;--amber:#ffc857;--grad:linear-gradient(120deg,var(--violet),var(--coral) 55%,var(--amber))}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font:400 17px/1.65 'DM Sans',system-ui,sans-serif;overflow-x:hidden}
-body::before{content:"";position:fixed;inset:0;z-index:-1;
-  background:radial-gradient(600px 400px at 85% 5%,rgba(124,92,255,.28),transparent 70%),
-             radial-gradient(500px 400px at 5% 40%,rgba(255,107,138,.14),transparent 70%),
-             radial-gradient(500px 400px at 90% 85%,rgba(53,240,192,.1),transparent 70%)}
+body{background:var(--bg);color:var(--text);font:400 16px/1.6 'DM Sans',system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(600px 400px at 85% 5%,rgba(124,92,255,.28),transparent 70%),radial-gradient(500px 400px at 5% 50%,rgba(255,107,138,.14),transparent 70%)}
 h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;line-height:1.1;letter-spacing:-.02em}
 a{color:inherit;text-decoration:none}
 :focus-visible{outline:2px solid var(--mint);outline-offset:3px;border-radius:6px}
-.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-section{padding:88px 0}
-h2{font-size:clamp(30px,5vw,44px);margin-bottom:12px}
-.sub{color:var(--muted);max-width:60ch;margin-bottom:40px}
-
-/* nav */
-nav{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);background:rgba(10,11,30,.72);border-bottom:1px solid rgba(42,46,92,.6)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-.logo{font:800 20px 'Bricolage Grotesque';background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-nav ul{display:flex;gap:26px;list-style:none;font-size:15px;color:var(--muted)}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+section{padding:56px 0}
+h2{font-size:clamp(26px,4.5vw,38px);margin-bottom:22px}
+nav{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);background:rgba(10,11,30,.75);border-bottom:1px solid rgba(42,46,92,.6)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+.logo{font:800 19px 'Bricolage Grotesque';background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+nav ul{display:flex;gap:24px;list-style:none;font-size:15px;color:var(--muted)}
 nav ul a:hover{color:var(--text)}
-.hire{padding:8px 18px;border-radius:99px;background:var(--grad);color:#0a0b1e;font-weight:700;font-size:15px}
+.hire{padding:7px 16px;border-radius:99px;background:var(--grad);color:#0a0b1e;font-weight:700;font-size:14px}
 
-/* hero */
-.hero{padding:96px 0 72px}
-.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}
-.status{display:inline-flex;align-items:center;gap:10px;padding:7px 16px;border:1px solid var(--line);border-radius:99px;font-size:14px;color:var(--muted);background:rgba(23,26,58,.6);margin-bottom:26px}
-.dot{width:9px;height:9px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 0 rgba(53,240,192,.7);animation:pulse 2s infinite}
-@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(53,240,192,0)}100%{box-shadow:0 0 0 0 rgba(53,240,192,0)}}
-h1{font-size:clamp(44px,8vw,88px);font-weight:800}
+.hero{padding:56px 0 40px}
+.hero .wrap{display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center}
+.status{display:inline-flex;align-items:center;gap:9px;padding:6px 14px;border:1px solid var(--line);border-radius:99px;font-size:13px;color:var(--muted);background:rgba(23,26,58,.6);margin-bottom:18px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--mint);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(53,240,192,0)}0%{box-shadow:0 0 0 0 rgba(53,240,192,.7)}}
+h1{font-size:clamp(38px,8vw,76px);font-weight:800}
 h1 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% 100%;animation:shift 6s ease-in-out infinite alternate}
 @keyframes shift{to{background-position:100% 0}}
-.role{font-size:clamp(18px,2.4vw,24px);margin:22px 0 14px;color:var(--text);min-height:1.5em}
+.role{font-size:clamp(17px,2.4vw,22px);margin:14px 0 10px;min-height:1.5em}
 .role b{color:var(--mint);font-weight:500}
 .cursor{display:inline-block;width:2px;height:1em;background:var(--mint);margin-left:3px;vertical-align:-3px;animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
-.lead{color:var(--muted);max-width:54ch}
-.btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
-.btn{padding:13px 26px;border-radius:12px;font-weight:700;border:1px solid var(--line);transition:transform .2s,box-shadow .2s}
-.btn.pri{background:var(--grad);color:#0a0b1e;border:0;box-shadow:0 10px 30px -10px rgba(255,107,138,.6)}
+.lead{color:var(--muted);max-width:50ch}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{padding:11px 22px;border-radius:12px;font-weight:700;border:1px solid var(--line);transition:transform .2s;font-size:15px}
+.btn.pri{background:var(--grad);color:#0a0b1e;border:0}
 .btn:hover{transform:translateY(-3px)}
-.avatar{aspect-ratio:1;border-radius:32% 68% 56% 44%/44% 38% 62% 56%;background:var(--grad);display:grid;place-items:center;
-  font:800 clamp(72px,12vw,130px) 'Bricolage Grotesque';color:#0a0b1e;box-shadow:0 0 0 10px rgba(124,92,255,.14),0 0 90px rgba(124,92,255,.45);animation:morph 9s ease-in-out infinite alternate}
+.avatar{aspect-ratio:1;border-radius:32% 68% 56% 44%/44% 38% 62% 56%;background:var(--grad);display:grid;place-items:center;font:800 clamp(60px,11vw,110px) 'Bricolage Grotesque';color:#0a0b1e;box-shadow:0 0 80px rgba(124,92,255,.45);animation:morph 9s ease-in-out infinite alternate}
 @keyframes morph{50%{border-radius:60% 40% 38% 62%/58% 62% 38% 42%}100%{border-radius:40% 60% 62% 38%/36% 44% 56% 64%}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:40px}
+.stat{padding:16px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+.stat b{display:block;font:800 clamp(24px,4vw,34px) 'Bricolage Grotesque';background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{color:var(--muted);font-size:13px;line-height:1.3;display:block}
 
-/* stats */
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:64px}
-.stat{padding:22px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
-.stat b{display:block;font:800 clamp(30px,4vw,42px) 'Bricolage Grotesque';background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.stat span{color:var(--muted);font-size:14px}
-
-/* about + skills */
-.about{display:grid;grid-template-columns:1fr 1fr;gap:48px}
-.about p+p{margin-top:16px}
-.about p{color:var(--muted)}
-.edu{margin-top:26px;padding:20px;border-left:3px solid var(--violet);background:var(--bg2);border-radius:0 14px 14px 0}
-.edu b{display:block;color:var(--text)}
-.edu span{color:var(--muted);font-size:15px}
-.skill{margin-bottom:20px}
-.skill h3{font-size:16px;color:var(--mint);margin-bottom:9px;font-weight:700}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chips span{padding:6px 14px;border-radius:99px;background:var(--card);border:1px solid var(--line);font-size:14px;transition:.2s}
-.chips span:hover{border-color:var(--coral);color:var(--coral);transform:translateY(-2px)}
+.chips span:hover{border-color:var(--coral);color:var(--coral)}
 
-/* projects */
-.projects{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-.proj{position:relative;padding:32px;border-radius:24px;background:linear-gradient(160deg,var(--card),var(--bg2));border:1px solid var(--line);overflow:hidden;transition:transform .25s,border-color .25s}
-.proj:hover{transform:translateY(-6px);border-color:var(--violet)}
-.proj::after{content:"";position:absolute;width:220px;height:220px;right:-80px;top:-80px;border-radius:50%;background:var(--c);filter:blur(70px);opacity:.28}
-.proj h3{font-size:26px;margin-bottom:14px}
-.proj ul{list-style:none;color:var(--muted);margin:16px 0 22px}
-.proj li{padding-left:22px;position:relative;margin-bottom:8px;font-size:16px}
+.projects{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.proj{position:relative;padding:24px;border-radius:22px;background:linear-gradient(160deg,var(--card),var(--bg2));border:1px solid var(--line);overflow:hidden;transition:transform .25s,border-color .25s}
+.proj:hover{transform:translateY(-5px);border-color:var(--c)}
+.proj::after{content:"";position:absolute;width:200px;height:200px;right:-80px;top:-80px;border-radius:50%;background:var(--c);filter:blur(70px);opacity:.28;pointer-events:none}
+.proj h3{font-size:23px;margin-bottom:10px}
+.pill{display:inline-block;padding:3px 11px;border-radius:99px;background:rgba(255,255,255,.07);font-size:12.5px;margin:0 5px 5px 0}
+.big{display:flex;gap:22px;margin:12px 0 6px}
+.big b{font:800 28px 'Bricolage Grotesque';color:var(--c)}
+.big span{display:block;font-size:12px;color:var(--muted)}
+.proj ul{list-style:none;color:var(--muted);margin:10px 0 14px;font-size:15px}
+.proj li{padding-left:20px;position:relative;margin-bottom:5px}
 .proj li::before{content:"✦";position:absolute;left:0;color:var(--c)}
-.pill{display:inline-block;padding:4px 12px;border-radius:99px;background:rgba(255,255,255,.07);font-size:13px;margin:0 6px 6px 0}
-.big{display:flex;gap:26px;margin:10px 0 4px}
-.big b{font:800 34px 'Bricolage Grotesque';color:var(--c)}
-.big span{display:block;font-size:13px;color:var(--muted)}
-.link{font-weight:700;color:var(--c)}
+.link{font-weight:700;color:var(--c);font-size:15px}
 
-/* demo */
-.demo{margin-top:24px;padding:28px;border-radius:24px;background:var(--bg2);border:1px dashed var(--violet)}
-.demo h3{font-size:22px;margin-bottom:6px}
-.demo p{color:var(--muted);font-size:15px;margin-bottom:16px}
-.demo textarea{width:100%;min-height:80px;padding:14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit;resize:vertical}
-.demo .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;align-items:center}
-.demo button{cursor:pointer;font:inherit}
+details{border-radius:18px;background:var(--card);border:1px solid var(--line)}
+details+details{margin-top:12px}
+summary{list-style:none;cursor:pointer;padding:16px 56px 16px 20px;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;background:var(--bg2);display:grid;place-items:center;color:var(--mint);font-size:20px;line-height:1}
+details[open] summary::after{content:"–"}
+summary b{display:block;font:700 18px 'Bricolage Grotesque'}
+summary small{color:var(--mint);font-size:13.5px}
+summary em{display:block;font-style:normal;color:var(--muted);font-size:14.5px;margin-top:2px}
+details ul{padding:0 20px 18px 40px;color:var(--muted);font-size:15px}
+details li{margin-bottom:5px}
+
+.demo{margin-top:18px;border:1px dashed var(--violet);background:var(--bg2)}
+.demo .in{padding:0 20px 20px}
+.demo p{color:var(--muted);font-size:14px;margin-bottom:12px}
+.demo textarea{width:100%;min-height:70px;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit;resize:vertical}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+.row button{cursor:pointer;font:inherit}
 .ex{padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--muted);font-size:13px}
 .ex:hover{border-color:var(--mint);color:var(--mint)}
-.meter{margin-top:18px;height:12px;border-radius:99px;background:var(--bg);overflow:hidden}
+.meter{margin-top:14px;height:10px;border-radius:99px;background:var(--bg);overflow:hidden}
 .meter i{display:block;height:100%;width:0;background:var(--mint);transition:width .5s,background .5s}
-#verdict{margin-top:10px;font-weight:700}
+#verdict{margin-top:8px;font-weight:700;font-size:15px}
 
-/* timeline */
-.tl{position:relative;padding-left:34px}
-.tl::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--violet),var(--coral),transparent)}
-.job{position:relative;margin-bottom:34px;padding:24px 26px;border-radius:20px;background:var(--card);border:1px solid var(--line)}
-.job::before{content:"";position:absolute;left:-34px;top:30px;width:18px;height:18px;border-radius:50%;background:var(--bg);border:3px solid var(--coral)}
-.job h3{font-size:21px}
-.job .meta{color:var(--mint);font-size:14px;margin:4px 0 12px}
-.job ul{color:var(--muted);padding-left:20px;font-size:16px}
-.job li{margin-bottom:6px}
+.more{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.more div{padding:18px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+.more b{display:block;font:700 17px 'Bricolage Grotesque';color:var(--amber);margin-bottom:4px}
+.more p{color:var(--muted);font-size:14px;line-height:1.5}
 
-/* achievements */
-.ach{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.ach div{padding:24px;border-radius:20px;background:var(--card);border:1px solid var(--line)}
-.ach b{display:block;font:700 19px 'Bricolage Grotesque';margin-bottom:8px;color:var(--amber)}
-.ach p{color:var(--muted);font-size:15px}
+.contact{text-align:center;padding:40px 20px;border-radius:28px;background:linear-gradient(135deg,rgba(124,92,255,.25),rgba(255,107,138,.18));border:1px solid var(--line)}
+.contact h2{font-size:clamp(28px,5.5vw,46px);margin-bottom:10px}
+.contact p{color:var(--muted);margin:0 auto 20px;max-width:42ch}
+.contact .btns{justify-content:center;margin:0}
+footer{padding:24px 0 30px;text-align:center;color:var(--muted);font-size:13px}
 
-/* contact */
-.contact{text-align:center;padding:48px 24px;border-radius:32px;background:linear-gradient(135deg,rgba(124,92,255,.25),rgba(255,107,138,.18));border:1px solid var(--line)}
-.contact h2{font-size:clamp(32px,6vw,56px)}
-.contact p{color:var(--muted);margin:0 auto 28px;max-width:46ch}
-.contact .btns{justify-content:center}
-footer{padding:36px 0;text-align:center;color:var(--muted);font-size:14px}
-
-@media(max-width:860px){
+@media(max-width:760px){
   nav ul{display:none}
-  .hero .wrap,.about,.projects,.ach{grid-template-columns:1fr}
-  .avatar{max-width:220px;order:-1}
-  .stats{grid-template-columns:1fr 1fr}
-  section{padding:64px 0}
+  .hero{padding:32px 0 24px}
+  .hero .wrap{grid-template-columns:1fr;gap:20px}
+  .avatar{width:96px;border-radius:50%;animation:none;font-size:42px;order:-1;box-shadow:0 0 40px rgba(124,92,255,.5)}
+  .status{margin-bottom:12px}
+  .stats{grid-template-columns:repeat(4,1fr);gap:8px;margin-top:28px}
+  .stat{padding:12px 6px;text-align:center;border-radius:14px}
+  .stat span{font-size:11px}
+  .stat b{font-size:22px}
+  section{padding:36px 0}
+  h2{margin-bottom:16px}
+  .projects,.more{grid-template-columns:1fr}
+  .proj{padding:20px}
+  .btn{padding:10px 18px;flex:1;text-align:center}
+  .contact{padding:30px 18px}
+  .contact .btn{flex:1 1 100%}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
@@ -144,144 +129,103 @@ footer{padding:36px 0;text-align:center;color:var(--muted);font-size:14px}
 
 <nav><div class="wrap">
   <a href="#top" class="logo">Rohit.dev</a>
-  <ul>
-    <li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li>
-    <li><a href="#projects">Projects</a></li><li><a href="#experience">Experience</a></li>
-  </ul>
+  <ul><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#experience">Experience</a></li></ul>
   <a href="#contact" class="hire">Hire me</a>
 </div></nav>
 
 <header class="hero" id="top"><div class="wrap">
   <div>
-    <div class="status"><span class="dot"></span>Open to internships and full-time roles in 2027</div>
+    <div class="status"><span class="dot"></span>Open to roles in 2027</div>
     <h1>Hi, I'm <span>Rohit Shrivastava</span></h1>
     <p class="role">I build <b id="typed"></b><span class="cursor"></span></p>
-    <p class="lead">Final-year B.Tech CS student (CGPA 8.7) with three internships in full stack and AI/ML. I ship secure REST APIs, clean React interfaces, and machine learning models that work in the real world.</p>
+    <p class="lead">Final-year B.Tech CSE student (CGPA 8.7) who ships secure APIs, clean React apps and ML models that work.</p>
     <div class="btns">
       <a class="btn pri" href="#projects">View my work</a>
-      <a class="btn" href="Rohit_Shrivastava_Resume.pdf" download>Download resume</a>
-      <a class="btn" href="#contact">Contact me</a>
+      <a class="btn" href="Rohit_Shrivastava_Resume.pdf" download>Resume</a>
     </div>
   </div>
   <div class="avatar" aria-hidden="true">RS</div>
 </div>
-<div class="wrap">
-  <div class="stats">
-    <div class="stat"><b>8.7</b><span>CGPA, B.Tech CSE</span></div>
-    <div class="stat"><b>94%</b><span>Scam detector accuracy</span></div>
-    <div class="stat"><b>23+</b><span>REST APIs shipped</span></div>
-    <div class="stat"><b>3</b><span>Internships completed</span></div>
-  </div>
-</div></header>
+<div class="wrap"><div class="stats">
+  <div class="stat"><b>8.7</b><span>CGPA</span></div>
+  <div class="stat"><b>94%</b><span>ML accuracy</span></div>
+  <div class="stat"><b>23+</b><span>REST APIs</span></div>
+  <div class="stat"><b>3</b><span>Internships</span></div>
+</div></div></header>
 
-<section id="about"><div class="wrap about">
-  <div>
-    <h2>About me</h2>
-    <p>I'm a full stack developer from New Delhi who enjoys turning ideas into working products, from the database and APIs to the screen the user touches.</p>
-    <p>My work spans the MERN stack and applied machine learning. I like secure, well-structured backends, and I care just as much about interfaces that feel fast and clear. I'm strong in DSA, OOP, DBMS and Operating Systems, which helps me write code that scales.</p>
-    <div class="edu">
-      <b>B.Tech, Computer Science and Engineering</b>
-      <span>Maharaja Agrasen Institute of Technology, GGSIPU. Expected 2027. CGPA 8.7/10</span>
-    </div>
-  </div>
-  <div id="skills">
-    <h2>Skills</h2>
-    <div class="skill"><h3>Languages</h3><div class="chips"><span>C++</span><span>Python</span><span>JavaScript</span><span>C</span><span>SQL</span></div></div>
-    <div class="skill"><h3>Frontend</h3><div class="chips"><span>React.js</span><span>HTML5</span><span>CSS3</span><span>Tailwind CSS</span><span>Responsive Design</span></div></div>
-    <div class="skill"><h3>Backend and database</h3><div class="chips"><span>Node.js</span><span>Express.js</span><span>FastAPI</span><span>REST APIs</span><span>JWT Auth</span><span>MongoDB</span><span>Mongoose</span></div></div>
-    <div class="skill"><h3>AI and machine learning</h3><div class="chips"><span>Scikit-learn</span><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Generative AI</span><span>Prompt Engineering</span><span>LLM APIs</span></div></div>
-    <div class="skill"><h3>Core CS and tools</h3><div class="chips"><span>DSA</span><span>OOP</span><span>Operating Systems</span><span>Computer Networks</span><span>Git</span><span>GitHub</span><span>Postman</span><span>AWS</span></div></div>
+<section id="skills"><div class="wrap">
+  <h2>Tech I use</h2>
+  <div class="chips">
+    <span>React.js</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>Tailwind CSS</span><span>JavaScript</span><span>Python</span><span>C++</span><span>SQL</span><span>FastAPI</span><span>Scikit-learn</span><span>Pandas</span><span>Generative AI</span><span>JWT Auth</span><span>DSA</span><span>OOP</span><span>Git</span><span>AWS</span>
   </div>
 </div></section>
 
-<section id="projects"><div class="wrap">
+<section id="projects" style="padding-top:20px"><div class="wrap">
   <h2>Projects</h2>
-  <p class="sub">Two projects that show how I think: one built around product workflows, the other around data and models.</p>
   <div class="projects">
     <article class="proj" style="--c:var(--violet)">
       <h3>Full Stack Job Portal</h3>
-      <div><span class="pill">React.js</span><span class="pill">Node.js</span><span class="pill">Express.js</span><span class="pill">MongoDB</span><span class="pill">Tailwind CSS</span></div>
+      <div><span class="pill">React</span><span class="pill">Node.js</span><span class="pill">MongoDB</span><span class="pill">Tailwind</span></div>
       <div class="big"><div><b>15+</b><span>REST APIs</span></div><div><b>2</b><span>user roles</span></div></div>
-      <ul>
-        <li>MERN-stack portal with separate recruiter and job-seeker workflows</li>
-        <li>JWT authentication and role-based authorization protect every private resource</li>
-        <li>APIs cover auth, job listings, applications and profile management</li>
-        <li>React frontend connected to an Express backend with MongoDB storage</li>
-      </ul>
-      <a class="link" href="https://github.com/Rohit9710/Job-Portal" target="_blank" rel="noopener">View on GitHub ↗</a>
-      <a class="link" href="https://jobnest-frontend-f59q.onrender.com" target="_blank" rel="noopener">Live Project Link ↗</a>
+      <ul><li>Separate recruiter and job-seeker workflows</li><li>JWT login with role-based access</li></ul>
+      <a class="link" href="https://github.com/Rohit9710" target="_blank" rel="noopener">View code ↗</a>
     </article>
     <article class="proj" style="--c:var(--coral)">
-      <h3>AI Scam Detection System</h3>
-      <div><span class="pill">Python</span><span class="pill">Scikit-learn</span><span class="pill">Pandas</span><span class="pill">FastAPI</span><span class="pill">React.js</span></div>
-      <div class="big"><div><b>94%</b><span>accuracy</span></div><div><b>0.93</b><span>F1-score</span></div><div><b>12k+</b><span>samples</span></div></div>
-      <ul>
-        <li>Flags suspicious emails, SMS messages and UPI scam inputs</li>
-        <li>Supervised models trained on TF-IDF features</li>
-        <li>FastAPI endpoints serve predictions to a responsive React dashboard</li>
-        <li>Born at the IGNITE 2026 Hackathon, where I led a team of 4</li>
-      </ul>
-      <a class="link" href="https://github.com/Rohit9710/ai-scam-detection-system" target="_blank" rel="noopener">View on GitHub ↗</a>
+      <h3>AI Scam Detector</h3>
+      <div><span class="pill">Python</span><span class="pill">Scikit-learn</span><span class="pill">FastAPI</span><span class="pill">React</span></div>
+      <div class="big"><div><b>94%</b><span>accuracy</span></div><div><b>0.93</b><span>F1-score</span></div></div>
+      <ul><li>Flags scam emails, SMS and UPI messages</li><li>Trained on 12,000+ samples</li></ul>
+      <a class="link" href="https://github.com/Rohit9710" target="_blank" rel="noopener">View code ↗</a>
     </article>
   </div>
 
-  <div class="demo">
-    <h3>Try a scam check</h3>
-    <p>A small in-browser demo using simple keyword rules. My real model uses TF-IDF and a trained classifier behind FastAPI.</p>
-    <label for="msg" style="position:absolute;left:-9999px">Message to check</label>
-    <textarea id="msg" placeholder="Paste an SMS or email here..."></textarea>
-    <div class="row">
-      <button class="btn pri" id="check" style="padding:10px 22px">Check message</button>
-      <button class="ex" data-t="Congratulations! You won a lottery of Rs 50,000. Click http://bit.ly/claim now and share your UPI PIN to receive the prize.">Try a scam example</button>
-      <button class="ex" data-t="Hi Rohit, the team meeting is moved to 4 PM tomorrow. Please check the updated agenda.">Try a safe example</button>
+  <details class="demo">
+    <summary><b>Try the scam checker</b><em>Paste a message and see a risk score</em></summary>
+    <div class="in">
+      <p>Simple keyword demo. My real model uses TF-IDF and a trained classifier.</p>
+      <label for="msg" style="position:absolute;left:-9999px">Message to check</label>
+      <textarea id="msg" placeholder="Paste an SMS or email here..."></textarea>
+      <div class="row">
+        <button class="btn pri" id="check" style="padding:8px 18px;flex:0 0 auto">Check</button>
+        <button class="ex" data-t="Congratulations! You won a lottery of Rs 50,000. Click http://bit.ly/claim now and share your UPI PIN to receive the prize.">Scam example</button>
+        <button class="ex" data-t="Hi Rohit, the team meeting is moved to 4 PM tomorrow. Please check the updated agenda.">Safe example</button>
+      </div>
+      <div class="meter"><i id="bar"></i></div>
+      <div id="verdict" aria-live="polite"></div>
     </div>
-    <div class="meter"><i id="bar"></i></div>
-    <div id="verdict" aria-live="polite"></div>
-  </div>
+  </details>
 </div></section>
 
-<section id="experience"><div class="wrap">
+<section id="experience" style="padding-top:20px"><div class="wrap">
   <h2>Experience</h2>
-  <p class="sub">Three internships in 2026 across full stack development, applied AI and automation.</p>
-  <div class="tl">
-    <div class="job">
-      <h3>Full Stack Developer Intern, Emertxe</h3><div class="meta">August 2026 to September 2026</div>
-      <ul><li>Built full-stack features in React.js, Node.js, Express.js and MongoDB for an app with user dashboards</li>
-      <li>Designed and shipped 8+ REST APIs for application logic and data management</li>
-      <li>Secured workflows with authentication, input validation and optimized database operations</li>
-      <li>Resolved 20+ bugs while collaborating with developers, delivering features on schedule</li></ul>
-    </div>
-    <div class="job">
-      <h3>Artificial Intelligence Intern, CantiLever</h3><div class="meta">July 2026 to August 2026</div>
-      <ul><li>Trained Logistic Regression and Random Forest models in Scikit-learn, reaching 92% accuracy on 10,000 records</li>
-      <li>Cleaned, encoded and scaled 10,000+ records to improve model quality</li>
-      <li>Delivered an ML prototype with a team of 4, combining supervised learning and Generative AI</li></ul>
-    </div>
-    <div class="job">
-      <h3>AI Automation Intern, IBM SkillsBuild (AICTE)</h3><div class="meta">June 2026 to July 2026</div>
-      <ul><li>Cut manual effort by about 40% with LLM-based workflows for repetitive technical tasks</li>
-      <li>Wrote prompts and API integrations that connect AI workflows to external services</li>
-      <li>Evaluated AWS deployment options for hosting AI applications</li></ul>
-    </div>
+  <details>
+    <summary><small>Aug to Sep 2026</small><b>Full Stack Intern, Emertxe</b><em>8+ REST APIs shipped, 20+ bugs fixed</em></summary>
+    <ul><li>Built React, Node.js and MongoDB features for an app with user dashboards</li><li>Added authentication, input validation and faster database queries</li></ul>
+  </details>
+  <details>
+    <summary><small>Jul to Aug 2026</small><b>AI Intern, CantiLever</b><em>92% accuracy on 10,000 records</em></summary>
+    <ul><li>Trained Logistic Regression and Random Forest models in Scikit-learn</li><li>Cleaned and scaled the data, then delivered a prototype with a team of 4</li></ul>
+  </details>
+  <details>
+    <summary><small>Jun to Jul 2026</small><b>AI Automation Intern, IBM SkillsBuild</b><em>Cut manual effort by about 40%</em></summary>
+    <ul><li>Built LLM-based workflows and API integrations for repetitive tasks</li><li>Evaluated AWS options for hosting AI apps</li></ul>
+  </details>
+</div></section>
+
+<section style="padding-top:20px"><div class="wrap">
+  <div class="more">
+    <div><b>93.61 percentile</b><p>Naukri Campus Young Turks 2026, national skill contest</p></div>
+    <div><b>Hackathon lead</b><p>Led a team of 4 at IGNITE 2026 and pitched an AI scam alert tool</p></div>
+    <div><b>B.Tech CSE, 2027</b><p>Maharaja Agrasen Institute of Technology, GGSIPU</p></div>
   </div>
 </div></section>
 
-<section><div class="wrap">
-  <h2>Achievements and learning</h2>
-  <p class="sub">Competitions, certifications and workshops outside the classroom.</p>
-  <div class="ach">
-    <div><b>93.61 percentile</b><p>Naukri Campus Young Turks 2026, a national-level skill contest.</p></div>
-    <div><b>Hackathon team lead</b><p>Led 4 people at IGNITE 2026 to build an AI scam alert solution and pitched it to the judges.</p></div>
-    <div><b>Certifications</b><p>Responsive Web Design (freeCodeCamp) and AI Automation (IBM SkillsBuild, AICTE). Workshops by IEEE, AlgoUniversity, Campus Crew and BIS.</p></div>
-  </div>
-</div></section>
-
-<section id="contact"><div class="wrap">
+<section id="contact" style="padding-top:20px"><div class="wrap">
   <div class="contact">
-    <h2>Let's build something together</h2>
-    <p>I'm looking for roles where I can ship real features and keep learning. Send me a message and I'll reply quickly.</p>
+    <h2>Let's work together</h2>
+    <p>Looking for a role where I can ship real features and keep learning.</p>
     <div class="btns">
-      <a class="btn pri" href="mailto:rohit9654763@gmail.com">rohit9654763@gmail.com</a>
+      <a class="btn pri" href="mailto:rohit9654763@gmail.com">Email me</a>
       <a class="btn" href="https://www.linkedin.com/in/rohitshrivastava5" target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn" href="https://github.com/Rohit9710" target="_blank" rel="noopener">GitHub</a>
     </div>
@@ -291,8 +235,7 @@ footer{padding:36px 0;text-align:center;color:var(--muted);font-size:14px}
 <footer>© 2026 Rohit Shrivastava · New Delhi, India</footer>
 
 <script>
-// typing effect
-const words=["full stack web apps.","secure REST APIs.","machine learning models.","AI-powered tools."];
+const words=["full stack web apps.","secure REST APIs.","machine learning models."];
 const el=document.getElementById('typed');
 let w=0,i=0,del=false;
 if(matchMedia('(prefers-reduced-motion:reduce)').matches){el.textContent=words[0]}
@@ -304,17 +247,13 @@ else (function tick(){
   i+=del?-1:1;
   setTimeout(tick,del?35:70);
 })();
-
-// scam demo (simple keyword heuristic)
-const flags=[[/(won|winner|lottery|prize|congratulations)/i,25],[/(urgent|immediately|act now|expires|last chance)/i,15],
-[/(upi|pin|otp|cvv|password|kyc|bank account)/i,25],[/(https?:\/\/|bit\.ly|tinyurl)/i,20],[/(click|claim|verify|update your)/i,15],[/(rs\.?\s?\d|₹|\$\d|free)/i,10]];
+const flags=[[/(won|winner|lottery|prize|congratulations)/i,25],[/(urgent|immediately|act now|expires|last chance)/i,15],[/(upi|pin|otp|cvv|password|kyc|bank account)/i,25],[/(https?:\/\/|bit\.ly|tinyurl)/i,20],[/(click|claim|verify|update your)/i,15],[/(rs\.?\s?\d|₹|\$\d|free)/i,10]];
 const msg=document.getElementById('msg'),bar=document.getElementById('bar'),out=document.getElementById('verdict');
 function check(){
   const t=msg.value.trim();
   if(!t){out.textContent='Paste a message first.';bar.style.width='0';return}
   let s=0;flags.forEach(([r,p])=>{if(r.test(t))s+=p});
   s=Math.min(98,s);
-  const bad=s>=50;
   bar.style.width=Math.max(s,6)+'%';
   bar.style.background=s>=50?'var(--coral)':s>=25?'var(--amber)':'var(--mint)';
   out.style.color=bar.style.background;
